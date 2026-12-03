@@ -1,101 +1,101 @@
 {
-  "refreshedAt": "2026-12-03T01:48:37.966Z",
+  "refreshedAt": "2026-12-03T13:44:01.391Z",
   "source": "Yahoo Finance via GitHub Actions",
   "quotes": {
     "M&MFIN": {
-      "price": 283.3,
-      "previousClose": 288.29998779296875,
-      "regularMarketTime": 1796205603,
+      "price": 277.65,
+      "previousClose": 283.29998779296875,
+      "regularMarketTime": 1796292002,
       "source": "Yahoo Finance"
     },
     "VGUARD": {
-      "price": 306.05,
-      "previousClose": 303.6499938964844,
-      "regularMarketTime": 1796205602,
+      "price": 303.3,
+      "previousClose": 306.04998779296875,
+      "regularMarketTime": 1796292000,
       "source": "Yahoo Finance"
     },
     "INDHOTEL": {
-      "price": 921,
-      "previousClose": 894.2999877929688,
-      "regularMarketTime": 1796205494,
+      "price": 901.9,
+      "previousClose": 921,
+      "regularMarketTime": 1796291999,
       "source": "Yahoo Finance"
     },
     "WABAG": {
-      "price": 1789.2,
-      "previousClose": 1793.5,
-      "regularMarketTime": 1796205601,
+      "price": 1799.8,
+      "previousClose": 1789.199951171875,
+      "regularMarketTime": 1796291999,
       "source": "Yahoo Finance"
     },
     "HDFCBANK": {
-      "price": 858.15,
-      "previousClose": 874.2999877929688,
-      "regularMarketTime": 1796205487,
+      "price": 862,
+      "previousClose": 858.1500244140625,
+      "regularMarketTime": 1796291999,
       "source": "Yahoo Finance"
     },
     "DABUR": {
-      "price": 411,
-      "previousClose": 405.79998779296875,
-      "regularMarketTime": 1796205494,
+      "price": 406.5,
+      "previousClose": 411,
+      "regularMarketTime": 1796291999,
       "source": "Yahoo Finance"
     },
     "WONDERLA": {
-      "price": 494.95,
-      "previousClose": 485,
-      "regularMarketTime": 1796205596,
+      "price": 493.5,
+      "previousClose": 494.95001220703125,
+      "regularMarketTime": 1796292001,
       "source": "Yahoo Finance"
     },
     "PVRINOX": {
-      "price": 1669.9,
-      "previousClose": 1645.0999755859375,
-      "regularMarketTime": 1796205595,
+      "price": 1665.6,
+      "previousClose": 1669.9000244140625,
+      "regularMarketTime": 1796292002,
       "source": "Yahoo Finance"
     },
     "AHLUCONT": {
-      "price": 522.7,
-      "previousClose": 540.4500122070312,
-      "regularMarketTime": 1796205600,
+      "price": 507.95,
+      "previousClose": 522.7000122070312,
+      "regularMarketTime": 1796291996,
       "source": "Yahoo Finance"
     },
     "AXISBANK": {
-      "price": 1408.8,
-      "previousClose": 1391,
-      "regularMarketTime": 1796205495,
+      "price": 1407.5,
+      "previousClose": 1408.800048828125,
+      "regularMarketTime": 1796292000,
       "source": "Yahoo Finance"
     },
     "RELIANCE": {
-      "price": 1349.1,
-      "previousClose": 1383.4000244140625,
-      "regularMarketTime": 1796205487,
+      "price": 1335.7,
+      "previousClose": 1349.0999755859375,
+      "regularMarketTime": 1796291999,
       "source": "Yahoo Finance"
     },
     "ICICIBANK": {
-      "price": 1650,
-      "previousClose": 1685.0999755859375,
-      "regularMarketTime": 1796205487,
+      "price": 1643,
+      "previousClose": 1650,
+      "regularMarketTime": 1796292000,
       "source": "Yahoo Finance"
     },
     "BHARTIARTL": {
-      "price": 2050,
-      "previousClose": 2146.300048828125,
-      "regularMarketTime": 1796205495,
+      "price": 2053.9,
+      "previousClose": 2050,
+      "regularMarketTime": 1796292000,
       "source": "Yahoo Finance"
     },
     "M&M": {
-      "price": 3428.2,
-      "previousClose": 3500,
-      "regularMarketTime": 1796205494,
+      "price": 3391,
+      "previousClose": 3428.199951171875,
+      "regularMarketTime": 1796291999,
       "source": "Yahoo Finance"
     },
     "LT": {
-      "price": 4110,
-      "previousClose": 4200,
-      "regularMarketTime": 1796205493,
+      "price": 4130,
+      "previousClose": 4110,
+      "regularMarketTime": 1796292000,
       "source": "Yahoo Finance"
     },
     "INDIGO": {
-      "price": 5470,
-      "previousClose": 5644.10009765625,
-      "regularMarketTime": 1796205494,
+      "price": 5499,
+      "previousClose": 5470,
+      "regularMarketTime": 1796291999,
       "source": "Yahoo Finance"
     }
   },
@@ -104,1303 +104,1309 @@
       "date": "2026-04-01",
       "value": 1158058.44,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-02",
       "value": 1160597.7,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-06",
       "value": 1172668.75,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-07",
       "value": 1175005.66,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-08",
       "value": 1234735.54,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-09",
       "value": 1220043.65,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-10",
       "value": 1241206.35,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-13",
       "value": 1230118.61,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-15",
       "value": 1251411.86,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-16",
       "value": 1259670.55,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-17",
       "value": 1256330.35,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-20",
       "value": 1260046.01,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-21",
       "value": 1281951.61,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-22",
       "value": 1275560.46,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-23",
       "value": 1262617.3,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-24",
       "value": 1258274.66,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-27",
       "value": 1271963.15,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-28",
       "value": 1271461.35,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-29",
       "value": 1277008.88,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-04-30",
       "value": 1266079.56,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-05-04",
       "value": 1267094.29,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-05-05",
       "value": 1264483.64,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.386Z"
     },
     {
       "date": "2026-05-06",
       "value": 1286062.76,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-05-07",
       "value": 1288076.69,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-05-08",
       "value": 1283644.05,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-05-11",
       "value": 1256522.8,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-05-12",
       "value": 1223771.71,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-05-13",
       "value": 1225146.35,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-05-14",
       "value": 1237533,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-05-15",
       "value": 1233711.2,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-05-18",
       "value": 1228851.91,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-05-19",
       "value": 1228114.49,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-05-20",
       "value": 1227668.09,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-05-21",
       "value": 1227128.21,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-05-22",
       "value": 1231697.5,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-05-25",
       "value": 1249314.95,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-05-26",
       "value": 1250640.77,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-05-27",
       "value": 1258847.71,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-05-29",
       "value": 1239392.1,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-01",
       "value": 1231468.3,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-02",
       "value": 1235743.75,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.961Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-03",
       "value": 1233580.5,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-04",
       "value": 1235160.49,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-05",
       "value": 1241563.15,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-08",
       "value": 1218702.57,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-09",
       "value": 1236431.01,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-10",
       "value": 1227305.49,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-11",
       "value": 1219353.65,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-12",
       "value": 1255921.46,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-15",
       "value": 1279420.89,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-16",
       "value": 1302941.02,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-17",
       "value": 1307468.54,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-18",
       "value": 1319289.76,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-19",
       "value": 1341153.1,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-22",
       "value": 1357382.06,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-23",
       "value": 1354321.14,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-24",
       "value": 1372629.27,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-25",
       "value": 1383000.35,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-29",
       "value": 1353791.65,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-06-30",
       "value": 1353236.34,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-07-01",
       "value": 1371473.66,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-07-02",
       "value": 1391244.81,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-07-03",
       "value": 1379275.28,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-07-06",
       "value": 1386227,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-07-07",
       "value": 1404524.89,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-07-08",
       "value": 1357878.84,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-07-09",
       "value": 1372994.09,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-07-10",
       "value": 1400749.54,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-07-13",
       "value": 1392887.24,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-07-14",
       "value": 1369812.3,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-07-15",
       "value": 1369347.16,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-07-16",
       "value": 1360943.19,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.387Z"
     },
     {
       "date": "2026-07-17",
       "value": 1356644.05,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-07-20",
       "value": 1368196.44,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-07-21",
       "value": 1373225.54,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-07-22",
       "value": 1364519.65,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-07-23",
       "value": 1354928.35,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-07-24",
       "value": 1350819.44,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-07-27",
       "value": 1357545.15,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-07-28",
       "value": 1347658.16,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-07-29",
       "value": 1361020.55,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-07-30",
       "value": 1368143.1,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-07-31",
       "value": 1379344.25,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-03",
       "value": 1404673.91,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-04",
       "value": 1393415.01,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-05",
       "value": 1398428.45,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-06",
       "value": 1390368.79,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-07",
       "value": 1391285.2,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-10",
       "value": 1394171.55,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-11",
       "value": 1382330.14,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-12",
       "value": 1376418.3,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-13",
       "value": 1373466.05,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.962Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-14",
       "value": 1374750.35,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-17",
       "value": 1374194.4,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-18",
       "value": 1376256.9,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-19",
       "value": 1373821.51,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-20",
       "value": 1391079.88,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-21",
       "value": 1384041.92,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-24",
       "value": 1378942.81,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-25",
       "value": 1386989.6,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-26",
       "value": 1400752.81,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-27",
       "value": 1391750.54,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-28",
       "value": 1381703.67,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-08-31",
       "value": 1368064.29,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-09-01",
       "value": 1365013.9,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-09-02",
       "value": 1355863.36,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-09-03",
       "value": 1362507.15,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-09-04",
       "value": 1358389.15,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-09-07",
       "value": 1351703.8,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-09-08",
       "value": 1352394.72,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-09-09",
       "value": 1355228.73,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-09-10",
       "value": 1370041.96,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-09-11",
       "value": 1379560.24,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-09-15",
       "value": 1339685.23,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-09-16",
       "value": 1337256.55,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-09-17",
       "value": 1345721.16,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-09-18",
       "value": 1369053.91,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-09-21",
       "value": 1365272.61,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-09-22",
       "value": 1356760.31,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.388Z"
     },
     {
       "date": "2026-09-23",
       "value": 1353765.64,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-09-24",
       "value": 1328522.89,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-09-25",
       "value": 1327436.35,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-09-28",
       "value": 1307507.59,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-09-29",
       "value": 1316235.5,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-09-30",
       "value": 1316813.94,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-01",
       "value": 1297041.85,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-05",
       "value": 1305474.15,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-06",
       "value": 1321560.96,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-07",
       "value": 1319464.05,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-08",
       "value": 1287912.1,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-09",
       "value": 1298616.11,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-12",
       "value": 1301443.51,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-13",
       "value": 1313643.95,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.963Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-14",
       "value": 1303576.3,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-15",
       "value": 1308821.54,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-16",
       "value": 1313500.39,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-19",
       "value": 1300446.59,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-21",
       "value": 1280779.31,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-22",
       "value": 1275018.54,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-23",
       "value": 1259374.49,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-26",
       "value": 1264310.95,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-27",
       "value": 1285713.7,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-28",
       "value": 1282396.4,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-29",
       "value": 1302870.16,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-10-30",
       "value": 1298905.96,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-11-02",
       "value": 1311745.74,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-11-03",
       "value": 1325454.64,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-11-04",
       "value": 1347929.35,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-11-05",
       "value": 1376359.4,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-11-06",
       "value": 1409814.89,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-11-09",
       "value": 1415546.47,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-11-11",
       "value": 1438220.55,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-11-12",
       "value": 1445257.96,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-11-13",
       "value": 1437945.63,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.389Z"
     },
     {
       "date": "2026-11-16",
       "value": 1419624.9,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.390Z"
     },
     {
       "date": "2026-11-17",
       "value": 1429478.15,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.390Z"
     },
     {
       "date": "2026-11-18",
       "value": 1418762.91,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.390Z"
     },
     {
       "date": "2026-11-19",
       "value": 1433080.97,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.390Z"
     },
     {
       "date": "2026-11-20",
       "value": 1440805.24,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.390Z"
     },
     {
       "date": "2026-11-23",
       "value": 1422059.5,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.390Z"
     },
     {
       "date": "2026-11-25",
       "value": 1434199.16,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.390Z"
     },
     {
       "date": "2026-11-26",
       "value": 1420685.26,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.390Z"
     },
     {
       "date": "2026-11-27",
       "value": 1416763.09,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.390Z"
     },
     {
       "date": "2026-11-30",
       "value": 1429568.79,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.964Z"
+      "savedAt": "2026-12-03T13:44:01.390Z"
     },
     {
       "date": "2026-12-01",
       "value": 1432345,
       "source": "Yahoo daily close",
-      "savedAt": "2026-12-03T01:48:37.965Z"
+      "savedAt": "2026-12-03T13:44:01.390Z"
+    },
+    {
+      "date": "2026-12-02",
+      "value": 1419164.69,
+      "source": "Yahoo daily close",
+      "savedAt": "2026-12-03T13:44:01.390Z"
     },
     {
       "date": "2026-12-03",
-      "value": 1419164.7,
+      "value": 1413631.55,
       "source": "Yahoo current quote",
-      "savedAt": "2026-12-03T01:48:37.965Z"
+      "savedAt": "2026-12-03T13:44:01.390Z"
     }
   ],
   "intraday": [
     {
-      "time": 1796183100,
-      "value": 1427562.54
+      "time": 1796269500,
+      "value": 1424761.91
     },
     {
-      "time": 1796183400,
-      "value": 1427032.4
+      "time": 1796269800,
+      "value": 1423327.56
     },
     {
-      "time": 1796183700,
-      "value": 1424180.5
+      "time": 1796270100,
+      "value": 1423366.6
     },
     {
-      "time": 1796184000,
-      "value": 1425209.36
+      "time": 1796270400,
+      "value": 1421330.3
     },
     {
-      "time": 1796184300,
-      "value": 1423864.7
+      "time": 1796270700,
+      "value": 1420668.55
     },
     {
-      "time": 1796184600,
-      "value": 1423473.6
+      "time": 1796271000,
+      "value": 1417849.09
     },
     {
-      "time": 1796184900,
-      "value": 1422913.51
+      "time": 1796271300,
+      "value": 1416476.61
     },
     {
-      "time": 1796185200,
-      "value": 1422670.21
+      "time": 1796271600,
+      "value": 1414799.61
     },
     {
-      "time": 1796185500,
-      "value": 1421201.76
+      "time": 1796271900,
+      "value": 1415911.54
     },
     {
-      "time": 1796185800,
-      "value": 1420788.35
+      "time": 1796272200,
+      "value": 1414994.8
     },
     {
-      "time": 1796186100,
-      "value": 1420373.9
+      "time": 1796272500,
+      "value": 1415658.15
     },
     {
-      "time": 1796186400,
-      "value": 1419596
+      "time": 1796272800,
+      "value": 1415513.5
     },
     {
-      "time": 1796186700,
-      "value": 1420336.11
+      "time": 1796273100,
+      "value": 1416641.7
     },
     {
-      "time": 1796187000,
-      "value": 1418122.81
+      "time": 1796273400,
+      "value": 1416254.86
     },
     {
-      "time": 1796187300,
-      "value": 1418985.68
+      "time": 1796273700,
+      "value": 1416566.9
     },
     {
-      "time": 1796187600,
-      "value": 1418843.51
+      "time": 1796274000,
+      "value": 1416077.4
     },
     {
-      "time": 1796187900,
-      "value": 1418557.19
+      "time": 1796274300,
+      "value": 1416823.35
     },
     {
-      "time": 1796188200,
-      "value": 1417556.85
+      "time": 1796274600,
+      "value": 1416161.76
     },
     {
-      "time": 1796188500,
-      "value": 1417057.64
+      "time": 1796274900,
+      "value": 1415168.74
     },
     {
-      "time": 1796188800,
-      "value": 1417486.51
+      "time": 1796275200,
+      "value": 1415334.21
     },
     {
-      "time": 1796189100,
-      "value": 1417754.89
+      "time": 1796275500,
+      "value": 1415812.13
     },
     {
-      "time": 1796189400,
-      "value": 1417271.46
+      "time": 1796275800,
+      "value": 1417151.8
     },
     {
-      "time": 1796189700,
-      "value": 1417551.1
+      "time": 1796276100,
+      "value": 1418641.27
     },
     {
-      "time": 1796190000,
-      "value": 1417685.85
+      "time": 1796276400,
+      "value": 1418007.15
     },
     {
-      "time": 1796190300,
-      "value": 1417888.4
+      "time": 1796276700,
+      "value": 1417027.95
     },
     {
-      "time": 1796190600,
-      "value": 1418024.65
+      "time": 1796277000,
+      "value": 1417992.19
     },
     {
-      "time": 1796190900,
-      "value": 1418483.7
+      "time": 1796277300,
+      "value": 1418802.84
     },
     {
-      "time": 1796191200,
-      "value": 1418176.5
+      "time": 1796277600,
+      "value": 1417339.55
     },
     {
-      "time": 1796191500,
-      "value": 1417709.76
+      "time": 1796277900,
+      "value": 1416503.9
     },
     {
-      "time": 1796191800,
-      "value": 1417471.1
+      "time": 1796278200,
+      "value": 1415961.19
     },
     {
-      "time": 1796192100,
-      "value": 1416227.19
+      "time": 1796278500,
+      "value": 1414911.2
     },
     {
-      "time": 1796192400,
-      "value": 1416358.11
+      "time": 1796278800,
+      "value": 1414385.44
     },
     {
-      "time": 1796192700,
-      "value": 1415742.96
+      "time": 1796279100,
+      "value": 1413325.06
     },
     {
-      "time": 1796193000,
-      "value": 1414853.35
+      "time": 1796279400,
+      "value": 1412777.5
     },
     {
-      "time": 1796193300,
-      "value": 1415355.25
+      "time": 1796279700,
+      "value": 1411872.7
     },
     {
-      "time": 1796193600,
-      "value": 1415195.6
+      "time": 1796280000,
+      "value": 1411836.71
     },
     {
-      "time": 1796193900,
-      "value": 1414358.34
+      "time": 1796280300,
+      "value": 1412584.52
     },
     {
-      "time": 1796194200,
-      "value": 1414792.29
+      "time": 1796280600,
+      "value": 1413090.26
     },
     {
-      "time": 1796194500,
-      "value": 1415328.15
+      "time": 1796280900,
+      "value": 1412166.86
     },
     {
-      "time": 1796194800,
-      "value": 1416071.21
+      "time": 1796281200,
+      "value": 1411319.47
     },
     {
-      "time": 1796195100,
-      "value": 1416817.31
+      "time": 1796281500,
+      "value": 1411703.39
     },
     {
-      "time": 1796195400,
-      "value": 1417182.54
+      "time": 1796281800,
+      "value": 1410404.17
     },
     {
-      "time": 1796195700,
-      "value": 1417657.09
+      "time": 1796282100,
+      "value": 1409950.15
     },
     {
-      "time": 1796196000,
-      "value": 1417297.11
+      "time": 1796282400,
+      "value": 1410084.25
     },
     {
-      "time": 1796196300,
-      "value": 1417388.1
+      "time": 1796282700,
+      "value": 1410296.8
     },
     {
-      "time": 1796196600,
-      "value": 1417197.65
+      "time": 1796283000,
+      "value": 1411208.6
     },
     {
-      "time": 1796196900,
-      "value": 1417452.96
+      "time": 1796283300,
+      "value": 1412473.53
     },
     {
-      "time": 1796197200,
-      "value": 1417669.75
+      "time": 1796283600,
+      "value": 1411687.09
     },
     {
-      "time": 1796197500,
-      "value": 1417445.55
+      "time": 1796283900,
+      "value": 1410429.54
     },
     {
-      "time": 1796197800,
-      "value": 1417507.45
+      "time": 1796284200,
+      "value": 1410544.51
     },
     {
-      "time": 1796198100,
-      "value": 1416741.63
+      "time": 1796284500,
+      "value": 1411273.34
     },
     {
-      "time": 1796198400,
-      "value": 1416911.6
+      "time": 1796284800,
+      "value": 1411267.67
     },
     {
-      "time": 1796198700,
-      "value": 1415720.75
+      "time": 1796285100,
+      "value": 1411860.54
     },
     {
-      "time": 1796199000,
-      "value": 1415506.7
+      "time": 1796285400,
+      "value": 1412267.41
     },
     {
-      "time": 1796199300,
-      "value": 1415431.41
+      "time": 1796285700,
+      "value": 1411293.81
     },
     {
-      "time": 1796199600,
-      "value": 1415502.71
+      "time": 1796286000,
+      "value": 1411911.98
     },
     {
-      "time": 1796199900,
-      "value": 1415001.7
+      "time": 1796286300,
+      "value": 1412027.29
     },
     {
-      "time": 1796200200,
-      "value": 1414555.15
+      "time": 1796286600,
+      "value": 1412890.29
     },
     {
-      "time": 1796200500,
-      "value": 1414580.11
+      "time": 1796286900,
+      "value": 1412091.14
     },
     {
-      "time": 1796200800,
-      "value": 1415992.08
+      "time": 1796287200,
+      "value": 1412377.11
     },
     {
-      "time": 1796201100,
-      "value": 1416315.31
+      "time": 1796287500,
+      "value": 1411560.06
     },
     {
-      "time": 1796201400,
-      "value": 1415701.19
+      "time": 1796287800,
+      "value": 1411770.75
     },
     {
-      "time": 1796201700,
-      "value": 1416318.56
+      "time": 1796288100,
+      "value": 1412165.09
     },
     {
-      "time": 1796202000,
-      "value": 1417827.72
+      "time": 1796288400,
+      "value": 1411809.11
     },
     {
-      "time": 1796202300,
-      "value": 1417829.9
+      "time": 1796288700,
+      "value": 1411638.16
     },
     {
-      "time": 1796202600,
-      "value": 1417690.59
+      "time": 1796289000,
+      "value": 1411191
     },
     {
-      "time": 1796202900,
-      "value": 1417833.15
+      "time": 1796289300,
+      "value": 1410712.81
     },
     {
-      "time": 1796203200,
-      "value": 1417405.29
+      "time": 1796289600,
+      "value": 1410214.41
     },
     {
-      "time": 1796203500,
-      "value": 1415797.59
+      "time": 1796289900,
+      "value": 1409980.2
     },
     {
-      "time": 1796203800,
-      "value": 1415842.48
+      "time": 1796290200,
+      "value": 1410675.71
     },
     {
-      "time": 1796204100,
-      "value": 1415806.51
+      "time": 1796290500,
+      "value": 1412609.7
     },
     {
-      "time": 1796204400,
-      "value": 1416220.39
+      "time": 1796290800,
+      "value": 1412949.65
     },
     {
-      "time": 1796204700,
-      "value": 1416175.25
+      "time": 1796291100,
+      "value": 1413003.85
     },
     {
-      "time": 1796205000,
-      "value": 1416405.59
+      "time": 1796291400,
+      "value": 1413184.71
     },
     {
-      "time": 1796205300,
-      "value": 1420048.15
+      "time": 1796291700,
+      "value": 1413753.51
     },
     {
-      "time": 1796205600,
-      "value": 1419164.69
+      "time": 1796292000,
+      "value": 1413631.55
     }
   ]
 }
